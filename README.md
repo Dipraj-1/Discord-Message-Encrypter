@@ -14,9 +14,3 @@ Perfect for sending secret messages or private images in Discord without using e
 - **Slash Command Support**: Quick encryption via `/encrypt` and image support.
 - **Local Only**: Everything happens on your client. No server involvement.
 
-## Installation
-
-1. Make sure you have **Vencord installed from source** (userplugins only work this way).
-   - Follow the official guide: https://docs.vencord.dev/installing/from-source/
-
-2. Go to your Vencord folder and navigate to:

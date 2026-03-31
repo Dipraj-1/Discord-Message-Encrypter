@@ -181,7 +181,7 @@ export default definePlugin({
     name: "MessageEncryptor",
     description: "Send AES-GCM encrypted messages over Discord. Right-click an encrypted message to decrypt it.",
     authors: [
-        { name: "Dipraj", id: 1407738161471422495n } // ← Replace 0n with your real Discord user ID (BigInt)
+        { name: "Dipraj", id: 1407738161471422495n } 
     ],
     settings,
 
